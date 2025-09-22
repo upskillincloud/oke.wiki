@@ -17,7 +17,7 @@ get the name of the pods
 get the name of the deployment
 
 * scale up and down the replicas
-* kubectl scale deployment dt-officetrax-consumer-2 --replicas=0 -n store-ops
+  1. kubectl scale deployment dt-officetrax-consumer-2 --replicas=0 -n store-ops
 * kubectl get pods -n store-ops -w
 * kubectl logs dt-officetrax-consumer-2 -n store-ops
 * kubectl describe dt-officetrax-consumer-2 -n store-ops -w
