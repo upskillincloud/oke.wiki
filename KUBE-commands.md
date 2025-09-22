@@ -20,7 +20,8 @@ get the name of the deployment
   1. kubectl scale deployment dt-officetrax-consumer-2 --replicas=0 -n store-ops
 * kubectl get pods -n store-ops -w
 * kubectl logs dt-officetrax-consumer-2 -n store-ops
-* kubectl describe dt-officetrax-consumer-2 -n store-ops -w
+* kubectl describe pods dt-officetrax-consumer-2 -n store-ops -w
+* kubectl describe po dt-officetrax-consumer-2 -n store-ops -w
 * kubectl get pods -A
 * kubectl delete pods tmp-shell -n default
 
